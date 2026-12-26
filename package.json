@@ -1,0 +1,40 @@
+{
+  "name": "com.serializabledictionary.unity",
+  "version": "1.0.0",
+  "displayName": "Serializable Dictionary",
+  "description": "Edit typed dictionaries in the Unity Inspector. Keep ordered rows, inspect duplicate keys and assign interface references.",
+  "unity": "2022.3",
+  "license": "MIT",
+  "author": {
+    "name": "Eduard Malkhasyan",
+    "url": "https://github.com/EduardMalkhasyan"
+  },
+  "keywords": [
+    "dictionary",
+    "serialization",
+    "inspector"
+  ],
+  "samples": [
+    {
+      "displayName": "First Dictionary",
+      "description": "Attach FirstDictionary to any GameObject, edit fruit counts and press Play to see the total.",
+      "path": "Samples~/FirstDictionary"
+    },
+    {
+      "displayName": "UI and Interfaces",
+      "description": "Requires Unity UI (com.unity.ugui). Open DemoScene to try colors, arrays and interface references.",
+      "path": "Samples~/UIAndInterfaces"
+    },
+    {
+      "displayName": "Addressables Wrapper",
+      "description": "Install Addressables (com.unity.addressables) before importing this optional AssetReferenceWrapper helper.",
+      "path": "Samples~/AddressablesWrapper"
+    }
+  ],
+  "documentationUrl": "https://github.com/EduardMalkhasyan/Serializable-Dictionary-Unity#readme",
+  "changelogUrl": "https://github.com/EduardMalkhasyan/Serializable-Dictionary-Unity/releases/tag/v1.0.0",
+  "licensesUrl": "https://github.com/EduardMalkhasyan/Serializable-Dictionary-Unity/blob/v1.0.0/LICENSE",
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0"
+  }
+}

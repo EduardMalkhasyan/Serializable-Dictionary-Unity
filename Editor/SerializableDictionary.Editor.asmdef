@@ -1,0 +1,10 @@
+{
+  "name": "SerializableDictionary.Editor",
+  "rootNamespace": "Project.Tools.DictionaryHelp",
+  "references": [
+    "SerializableDictionary"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

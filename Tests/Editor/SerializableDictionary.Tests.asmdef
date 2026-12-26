@@ -1,0 +1,15 @@
+{
+  "name": "SerializableDictionary.Tests",
+  "rootNamespace": "DictionaryEditorTests",
+  "references": [
+    "SerializableDictionary",
+    "SerializableDictionary.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

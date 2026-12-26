@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.tmp
+*.tgz
